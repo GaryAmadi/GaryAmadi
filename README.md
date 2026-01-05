@@ -6,8 +6,7 @@ Data Science & Machine Learning
 
 * 🌍  I'm based in MD,USA
 * ✉️  You can contact me at [garyamadi@gmail.com](mailto:garyamadi@gmail.com)
-* 🧠  I'm learning Machine Learning & DS
-* 🤝  I'm open to collaborating on Projects
+
 
 
 
