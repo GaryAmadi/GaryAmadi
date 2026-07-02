@@ -4,7 +4,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Data Science & Machine Learning
 -------------------------------
 
-* 🌍  I'm based in MD,USA
 * ✉️  You can contact me at [garyamadi@gmail.com](mailto:garyamadi@gmail.com)
 
 
