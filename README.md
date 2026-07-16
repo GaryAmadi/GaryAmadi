@@ -1,7 +1,4 @@
-Data Science
--------------------------------
-
-* ✉️  You can contact me at [iamgaryamadi@gmail.com](mailto:iamgaryamadi@gmail.com)
+* ✉️  You can contact me at [iamgaryamadi@gmail.com](mailto:garyamadi@gmail.com)
 
 
 
