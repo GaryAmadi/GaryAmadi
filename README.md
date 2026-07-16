@@ -1,4 +1,4 @@
-* ✉️  You can contact me at [iamgaryamadi@gmail.com](mailto:garyamadi@gmail.com)
+* ✉️  You can contact me at [garyamadi@gmail.com](mailto:garyamadi@gmail.com)
 
 
 
